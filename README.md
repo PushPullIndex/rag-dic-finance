@@ -442,6 +442,5 @@ Ministral
 Réponse
 ```
 
-Aucune base vectorielle Cloud ni API propriétaire de génération n'est nécessaire au fonctionnement du pipeline.
-
-Cette architecture permet ainsi de limiter l'exposition de documents financiers potentiellement confidentiels.
+Aucune base vectorielle Cloud ni API propriétaire de génération n’est nécessaire au fonctionnement du pipeline.
+L’architecture privilégie une exécution locale, conformément aux contraintes du projet.

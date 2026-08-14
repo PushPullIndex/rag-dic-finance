@@ -1,0 +1,31 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Variables d'environnement / secrets
+.env
+.env.*
+
+# Index FAISS généré localement
+faiss_index/
+
+# Cache Hugging Face
+.cache/
+huggingface/
+
+# VS Code
+.vscode/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
